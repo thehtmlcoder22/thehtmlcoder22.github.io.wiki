@@ -1,1 +1,1 @@
-Home
+[Home](https://github.com/thehtmlcoder22/thehtmlcoder22.github.io/wiki#welcome-to-the-thehtmlcoder22githubio-wiki)
